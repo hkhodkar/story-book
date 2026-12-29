@@ -1,62 +1,46 @@
-# Project Name
+# React component library
 
-Welcome to the **@Hatef/storybook**! This project is a collection of React components developed using Storybook.
+Twelve React components with a light and a dark theme, written in TypeScript and documented in Storybook. Published on npm as [`@hatef_khodkar/storybook`](https://www.npmjs.com/package/@hatef_khodkar/storybook).
 
-## Table of Contents
+Live Storybook: https://hkhodkar.github.io/story-book/
 
-- [Setup](#setup)
-- [Running the Project](#running-the-project)
-- [Live URL](#live-url)
-- [Contributing](#contributing)
-- [License](#license)
+## Components
 
-## Setup
+Badge, Bottom sheet, Button, Checkbox, Colors, Dialog, Expansion panel, Input, Loading, Pagination, Report card and Select.
 
-To get started with the project, follow these steps:
+Every component has a page with its props and stories for its variants. The theme switch is in the Storybook toolbar.
 
-1. **Clone the repository:**
+## Use it
 
-   ```bash
-   git clone https://github.com/hkhodkar/story-book.git
-   cd story-book
-   ```
+It works with React 16.8, 17 and 18.
 
-2. **Install dependencies:**
+```bash
+npm install @hatef_khodkar/storybook
+```
 
-   ```bash
-   npm install
-   touch ./.git/COMMIT_EDITMSG
-   ```
+```tsx
+import { Button } from "@hatef_khodkar/storybook";
+import "@hatef_khodkar/storybook/dist/index.esm.css";
 
-3. **Start Storybook:**
-   ```bash
-   npm run test:generate-output
-   touch ./.git/COMMIT_EDITMSG
-   npm run storybook
-   ```
+<Button variant="primary">Save</Button>
+```
 
-## Running the Project
+For the dark theme, set `data-mode="dark"` on the `html` element.
 
-To run the project locally:
+## Built with
 
-1. **Start the development server:**
+React 18, TypeScript, Tailwind CSS 3, Storybook 8, Jest with Testing Library, and Rollup for the package.
 
-   ```bash
-   npm storybook
-   ```
+## Run it
 
-2. Open your browser and navigate to `http://localhost:6006` to view the Storybook.
+```bash
+npm install
+npm run test:generate-output
+npm run storybook
+```
 
-## Live URL
-
-You can view the live version of this Storybook at the following URL:
-
-[Live Storybook URL](https://hkhodkar.github.io/story-book/?path=/docs/readme--docs)
-
-## Contributing
-
-We welcome contributions! Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests.
+Then open http://localhost:6006. The second command runs the 140 tests and writes the results that Storybook shows, so it has to come first.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+MIT, see [LICENSE](https://github.com/hkhodkar/story-book/blob/master/LICENSE).
